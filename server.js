@@ -15,7 +15,7 @@ app.use(
     })
 );
 
-const PORT = process.env.PORT || 10000;
+const PORT = process.env.PORT || 443;
 
 app.listen(PORT, () => {
     console.log(`Proxy listening on ${PORT}`);
