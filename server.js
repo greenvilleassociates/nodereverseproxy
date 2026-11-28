@@ -8,7 +8,7 @@ app.set('trust proxy', true);
 app.use(
     '/',
     createProxyMiddleware({
-        target: 'https://your-api.onrender.com',
+        target: 'https://api242.onrender.com',
         changeOrigin: true,
         secure: true,
         logLevel: 'debug'
